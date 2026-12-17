@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "@gofynd/fdk-client-javascript": "^3.16.2",
+    "@gofynd/fdk-client-javascript": "^3.37.0",
     "axios": "^1.7.2",
     "cookie-parser": "^1.4.6",
     "react": "^18.3.1",
