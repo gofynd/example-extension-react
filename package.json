@@ -48,5 +48,9 @@
     "supertest": "^7.0.0",
     "vite": "^5.3.5",
     "vite-plugin-require-transform": "^1.0.21"
+  },
+  "allowScripts": {
+    "esbuild": true,
+    "fsevents": true
   }
 }
